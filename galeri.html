@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lepa.co.id — Galeri</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Courier New", Courier, monospace; 
+            background-color: #ffffff; 
+            color: #000000; 
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            display: flex;
+            width: 100%;
+            max-width: 950px;
+            gap: 50px;
+        }
+
+        /* Navigasi Kiri */
+        header {
+            width: 200px;
+            position: fixed;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #000000; 
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .menu-list {
+            list-style: none;
+        }
+
+        .menu-list li {
+            margin-bottom: 12px;
+        }
+
+        .menu-list li a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: block;
+            border: 2px solid #000000;
+            padding: 8px 15px;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .menu-home {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .menu-home:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .menu-galeri {
+            background-color: #000000;
+            color: #ffffff !important;
+        }
+
+        /* Area Konten Utama */
+        main {
+            flex: 1;
+            margin-left: 250px; 
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            letter-spacing: 2px;
+        }
+
+        .art-container {
+            display: flex;
+            flex-direction: column;
+            gap: 60px; 
+        }
+
+        .art-card {
+            background: #ffffff;
+            border: 2px solid #000000; 
+            padding: 12px;
+        }
+
+        .art-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: grayscale(100%); 
+            transition: filter 0.3s ease;
+        }
+
+        .art-card img:hover {
+            filter: grayscale(0%); 
+        }
+
+        .art-details {
+            margin-top: 15px;
+            font-size: 12px;
+            line-height: 1.6;
+            border-top: 1px dashed #000000;
+            padding-top: 10px;
+        }
+
+        .art-title {
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .footer {
+            margin-top: 100px;
+            font-size: 11px;
+            color: #555555;
+            border-top: 1px solid #000000;
+            padding-top: 20px;
+            text-transform: uppercase;
+        }
+
+        /* Responsif HP */
+        @media (max-width: 768px) {
+            body {
+                padding: 20px;
+            }
+            .wrapper {
+                flex-direction: column;
+                gap: 30px;
+            }
+            header {
+                position: relative;
+                width: 100%;
+                border-bottom: 2px solid #000000;
+                padding-bottom: 20px;
+            }
+            .logo {
+                margin-bottom: 15px;
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+            .menu-list {
+                display: flex;
+                gap: 10px;
+            }
+            .menu-list li {
+                flex: 1;
+                margin-bottom: 0;
+            }
+            main {
+                margin-left: 0;
+            }
+            .art-container {
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+ 
+        </header>
+
+        <main>
+            <h2 class="section-title">
+            
+            <div class="art-container">
+                
+                <!-- KARYA 1: MORONS -->
+                <div class="art-card">
+                    <!-- Memanggil gambar morons.png lokal -->
+                    <img src="morons.png" alt="Morons by Banksy">
+                    <div class="art-details">
+                        <span class="art-title">MORONS</span><br>
+                        "I can't believe you morons actually buy this shit." Satire tajam terhadap komersialisasi industri seni modern dalam pelelangan fisik.
+                    </div>
+                </div>
+
+                <!-- KARYA 2: FLAG -->
+                <div class="art-card">
+                    <!-- Memanggil gambar flag.png lokal -->
+                    <img src="flag.png" alt="Flag by Banksy">
+                    <div class="art-details">
+                        <span class="art-title">FLAG</span><br>
+                        Visualisasi kontras anak-anak jalanan mengibarkan bendera di atas bangkai mobil, di bawah sorotan lampu yang dingin.
+                   
+                   
+                   
+                     </div>
+                </div>
+
+            </div>
+
+            <footer class="footer">
+                © LEPA. Seluruh konten dilindungi oleh ketiadaan hak cipta. <br>
+                Situs ini tidak menggunakan pelacak atau cookies.
+            </footer>
+        </main>
+
+    </div>
+
+</body>
+</html>
